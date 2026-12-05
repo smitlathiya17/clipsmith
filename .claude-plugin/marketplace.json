@@ -1,0 +1,13 @@
+{
+  "name": "clipsmith",
+  "owner": { "name": "smitlathiya17" },
+  "metadata": { "description": "clipsmith: long video to vertical clips, run by Claude Code" },
+  "plugins": [
+    {
+      "name": "clipsmith",
+      "source": "./",
+      "description": "Turn long YouTube videos and livestreams into vertical, captioned short-form clips.",
+      "version": "1.0.0"
+    }
+  ]
+}

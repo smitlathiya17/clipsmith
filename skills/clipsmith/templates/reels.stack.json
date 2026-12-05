@@ -1,0 +1,19 @@
+{
+  "source": "../source.mp4",
+  "transcript": "transcript.json",
+  "fps": "60",
+  "font": "Helvetica",
+  "face": [380, 225, 5, 471],
+  "game": [785, 930, 470, 70],
+  "face_big": [190, 225, 100, 471],
+  "game_top": [1350, 800, 450, 120],
+  "global_fix": {},
+  "clips": {
+    "01_example": {
+      "title": "HOOK TITLE HERE",
+      "ranges": [[120.0, 165.5]],
+      "windows": [],
+      "fix": {}
+    }
+  }
+}

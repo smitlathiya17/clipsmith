@@ -1,0 +1,19 @@
+{
+  "source": "../source.mp4",
+  "transcript": "transcript.json",
+  "fps": "60",
+  "font": "Helvetica",
+  "face": [480, 338, 30, 330],
+  "game_x": 560,
+  "counter": null,
+  "cap_y": 1260,
+  "global_fix": {},
+  "clips": {
+    "01_example": {
+      "title": "HOOK TITLE\\NTWO LINES",
+      "ranges": [[300.0, 330.0], [338.5, 352.0]],
+      "shots": [{"a": 300.0, "b": 302.0, "mode": "fs", "x": 656}],
+      "fix": {}
+    }
+  }
+}

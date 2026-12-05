@@ -1,0 +1,14 @@
+*.mp4
+*.mov
+*.mkv
+*.webm
+*.m4a
+*.wav
+*.jpg
+*.png
+!docs/*.png
+*_work/
+pieces/
+__pycache__/
+.DS_Store
+.venv/

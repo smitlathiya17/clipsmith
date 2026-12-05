@@ -1,0 +1,10 @@
+{
+  "name": "clipsmith",
+  "version": "1.0.0",
+  "description": "Turn long YouTube videos and livestreams into vertical, captioned Reels / TikToks / Shorts with Claude: download, transcribe, pick the best moments, render 9:16, self-check, write captions.",
+  "author": { "name": "smitlathiya17", "url": "https://github.com/smitlathiya17" },
+  "homepage": "https://github.com/smitlathiya17/clipsmith",
+  "repository": "https://github.com/smitlathiya17/clipsmith",
+  "license": "MIT",
+  "keywords": ["video", "clips", "shorts", "reels", "tiktok", "ffmpeg", "whisper", "youtube", "content-creation"]
+}
